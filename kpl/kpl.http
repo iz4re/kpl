@@ -1,0 +1,6 @@
+@kpl_HostAddress = http://localhost:5122
+
+GET {{kpl_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
